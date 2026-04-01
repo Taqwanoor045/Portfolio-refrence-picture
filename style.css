@@ -1,0 +1,41 @@
+body {
+    background: #2f477a;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.profile {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.profile img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+}
+
+.profile span {
+    color: #00ff00;
+    font-weight: bold;
+}
+
+.content {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.content ol {
+    padding-left: 20px;
+}
+
+.content p {
+    color: #39ff14;
+}
+
